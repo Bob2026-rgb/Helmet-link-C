@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#243240" android:pathData="M37,62 C34,48 39,37 53,35 C66,34 73,44 73,56 L72,67 C71,71 68,73 63,73 L50,72 C43,71 39,68 37,62 Z" />
+    <path android:strokeColor="#3A4D61" android:strokeWidth="1.2" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M37,62 C34,48 39,37 53,35 C66,34 73,44 73,56 L72,67 C71,71 68,73 63,73 L50,72 C43,71 39,68 37,62 Z" />
+    <path android:fillColor="#3A4D61" android:pathData="M51,38 C57,37 62,39 65,43 C60,42 55,41 51,38 Z M40,62 L57,67 L50,70 C45,69 42,66 40,62 Z" />
+    <path android:fillColor="#141D26" android:pathData="M50,49 C58,46 68,47 72.5,51 L72,61 C65,64 57,63 53,60 C50,57 49,53 50,49 Z" />
+    <path android:strokeColor="#5B7187" android:strokeWidth="1.2" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M50,49 C58,46 68,47 72.5,51 L72,61 C65,64 57,63 53,60 C50,57 49,53 50,49 Z" />
+    <path android:strokeColor="#FFB020" android:strokeWidth="2.2" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M31,48 Q27,54 31,60" />
+    <path android:strokeColor="#FFB020" android:strokeWidth="2.2" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M28,44 Q21.5,54 28,64" />
+    <path android:strokeColor="#FFB020" android:strokeWidth="2.2" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M25,41 Q17,54 25,67" />
+    <path android:strokeColor="#FFB020" android:strokeWidth="2.2" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M77,48 Q81,54 77,60" />
+    <path android:strokeColor="#FFB020" android:strokeWidth="2.2" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M80,44 Q86.5,54 80,64" />
+    <path android:strokeColor="#FFB020" android:strokeWidth="2.2" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M83,41 Q91,54 83,67" />
+</vector>
